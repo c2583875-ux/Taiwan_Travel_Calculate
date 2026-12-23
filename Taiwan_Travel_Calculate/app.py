@@ -18,9 +18,9 @@ st.write("輸入旅遊條件，估算整趟旅遊的費用。")
 # 2. 讀取 Excel
 # =========================
 
-transport = pd.read_excel("travel_data1.xlsx")
-hotel = pd.read_excel("travel_data2.xlsx")
-food = pd.read_excel("travel_data3.xlsx")
+transport = pd.read_excel("Taiwan_Travel_Calculate/travel_data1.xlsx")
+hotel = pd.read_excel("Taiwan_Travel_Calculate/travel_data2.xlsx")
+food = pd.read_excel("Taiwan_Travel_Calculate/travel_data3.xlsx")
 
 # =========================
 # 3. 使用者輸入
